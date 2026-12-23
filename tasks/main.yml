@@ -1,7 +1,17 @@
 ---
-# add motd file
+- name: "[MOTD] Validate contact email"
+  assert:
+    that:
+      - motd_contact_email is string
+      - motd_contact_email is match('^([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+)?$')
+      - "'\\n' not in motd_contact_email"
+    fail_msg: "motd_contact_email must be empty or a plain email address"
+    quiet: true
+
 - name: "[MOTD] Set motd banner"
   template:
     src: "motd.j2"
     dest: "/etc/motd"
-    mode: 0700
+    owner: root
+    group: root
+    mode: "0644"

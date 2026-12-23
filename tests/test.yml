@@ -1,5 +1,5 @@
 ---
 - hosts: localhost
-  remote_user: root
+  become: true
   roles:
-    - ansible-motd
+    - role: "{{ playbook_dir | dirname }}"

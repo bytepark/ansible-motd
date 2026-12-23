@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/bytepark/ansible-motd.svg?branch=master)](https://travis-ci.org/bytepark/ansible-motd)
+[![CI](https://github.com/bytepark/ansible-motd/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/bytepark/ansible-motd/actions/workflows/ci.yml)
 
 ansible-motd
 =========
@@ -13,7 +13,7 @@ No further requirements besides bash.
 Role Variables
 --------------
 
-motd_contact_email - email address to display 
+motd_contact_email - email address to display (empty or a plain email address)
 
 Dependencies
 ------------
